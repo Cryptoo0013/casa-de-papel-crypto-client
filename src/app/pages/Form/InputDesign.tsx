@@ -82,7 +82,7 @@ export const InputDesign: React.FC = () => {
 
         try {
             // Отправляем данные на бэкенд
-            const response = await fetch('https://fbd6-185-143-147-136.ngrok-free.app/api/submit', {
+            const response = await fetch('https://casa-de-papel-crypto-server.onrender.com/submit', {
                 method: 'POST',
                 headers: {
                     'Content-Type': 'application/json',
@@ -102,7 +102,7 @@ export const InputDesign: React.FC = () => {
 
             const result: ApiResponse = await response.json();
 
-            if (result.success) {
+            if (response.ok) {
                 setSubmitStatus({
                     type: "success",
                     message: "Спасибо за регистрацию! Ваши данные успешно сохранены."
